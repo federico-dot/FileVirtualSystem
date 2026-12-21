@@ -1,0 +1,5 @@
+/target/
+/virtual-fs.dat
+/vfs-*.tmp
+/.idea/
+*.iml
